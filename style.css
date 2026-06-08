@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    background-color: coral;
+    color: white;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    padding-left: 150px;
+    padding-right: 150px;
+}
+
+.Logo {
+    font-weight: bold;
+}
+
+.links {
+    display: flex;
+    gap: 10px;
+}
+
+.firstsection {
+    display: flex;
+    background-color: coral;
+    color: white;
+    padding-top: 70px;
+      padding-bottom: 70px;
+     padding-left: 150px;
+    padding-right: 150px;
+}
+
+.firstcolumntitle {
+    font-weight: bold;
+    font-size: 60px;
+}
+
+.secondcolumn {
+  background-color: gray;
+  width: 500px;
+  height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border-radius: 6px;
+  margin: 20px;
+}
+
+.button1 {
+    background-color: blue;
+    padding-left: 2px;
+    padding-right: 2px;
+     width: fit-content; 
+  padding: 10px 24px;
+  margin: 5px;
+  margin-left: 0px;
+}
+
+
+.secondsection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.cardrow {
+    display: flex;
+    gap: 40px;
+}
+
+.secondtitle {
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.picture {
+  width: 160px;
+  height: 160px;
+  border: 2px solid #4A90E2;
+  border-radius: 16px;
+  margin-bottom: 12px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 160px;
+
+}
+
+.cardtext {
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
